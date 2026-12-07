@@ -1,0 +1,207 @@
+<!DOCTYPE html><html lang="id"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Lupa Password - Klinik Sehat</title>
+<!-- Google Fonts: Public Sans -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "page-bg": "#F9F9F9",
+                        "primary": "#005440",
+                        "on-error": "#ffffff",
+                        "border": "#E0E0E0",
+                        "tertiary-fixed": "#ffdad4",
+                        "success": "#3B6D11",
+                        "primary-container": "#0f6e56",
+                        "inverse-surface": "#2d312f",
+                        "secondary-fixed-dim": "#a4c9ff",
+                        "inverse-primary": "#84d6b9",
+                        "neutral-text-secondary": "#666666",
+                        "error-container": "#ffdad6",
+                        "secondary-container": "#7ab3ff",
+                        "primary-light": "#E1F5EE",
+                        "tertiary": "#78352b",
+                        "on-secondary-container": "#00447e",
+                        "on-surface": "#181d1a",
+                        "on-primary-container": "#9aedcf",
+                        "neutral-text-primary": "#1A1A1A",
+                        "tertiary-container": "#954c41",
+                        "surface-tint": "#086b53",
+                        "warning": "#854F0B",
+                        "outline": "#6f7a74",
+                        "on-secondary-fixed-variant": "#004883",
+                        "on-primary": "#ffffff",
+                        "background": "#f7faf6",
+                        "surface-variant": "#e0e3e0",
+                        "surface-container": "#ebefeb",
+                        "outline-variant": "#bec9c3",
+                        "on-tertiary-container": "#ffd3cc",
+                        "danger": "#A32D2D",
+                        "primary-fixed-dim": "#84d6b9",
+                        "secondary": "#1960a6",
+                        "on-tertiary-fixed": "#3b0804",
+                        "success-light": "#EAF3DE",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#FFFFFF",
+                        "surface-container-low": "#f1f4f1",
+                        "on-primary-fixed-variant": "#00513e",
+                        "neutral-text-muted": "#9E9E9E",
+                        "surface-container-high": "#e5e9e5",
+                        "surface-bright": "#f7faf6",
+                        "error": "#ba1a1a",
+                        "inverse-on-surface": "#eef2ee",
+                        "on-secondary-fixed": "#001c39",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#d4e3ff",
+                        "on-error-container": "#93000a",
+                        "surface-dim": "#d7dbd7",
+                        "on-background": "#181d1a",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#a0f3d4",
+                        "on-primary-fixed": "#002117",
+                        "tertiary-fixed-dim": "#ffb4a8",
+                        "on-tertiary-fixed-variant": "#743329",
+                        "surface-container-highest": "#e0e3e0",
+                        "on-surface-variant": "#3f4944"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "600px",
+                        "stack-gap-sm": "8px",
+                        "section-gap": "24px",
+                        "page-margin": "16px",
+                        "touch-target-min": "40px",
+                        "element-gap": "16px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Public Sans"],
+                        "headline-md": ["Public Sans"],
+                        "title-card": ["Public Sans"],
+                        "headline-lg": ["Public Sans"],
+                        "label-sm": ["Public Sans"],
+                        "body-lg": ["Public Sans"],
+                        "caption": ["Public Sans"]
+                    },
+                    "fontSize": {
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-md": ["18px", { "lineHeight": "24px", "fontWeight": "500" }],
+                        "title-card": ["16px", { "lineHeight": "20px", "fontWeight": "500" }],
+                        "headline-lg": ["24px", { "lineHeight": "32px", "fontWeight": "500" }],
+                        "label-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "caption": ["12px", { "lineHeight": "16px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+    </style>
+</head>
+<body class="bg-page-bg text-neutral-text-primary font-body-md min-h-screen flex flex-col pb-20">
+<!-- TopAppBar (From JSON) -->
+<header class="bg-surface dark:bg-surface-container-lowest w-full top-0 sticky border-b border-border dark:border-outline-variant z-50">
+<div class="flex justify-between items-center h-16 px-page-margin max-w-container-max mx-auto">
+<div class="flex items-center gap-2 cursor-pointer active:opacity-80">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed" style="font-variation-settings: 'FILL' 1;">medical_services</span>
+<span class="font-headline-lg text-headline-lg font-bold text-primary dark:text-primary-fixed">Klinik Sehat</span>
+</div>
+<div class="cursor-pointer active:opacity-80 hover:bg-primary-light dark:hover:bg-primary-container transition-colors rounded px-3 py-2 flex items-center">
+<span class="font-headline-md text-headline-md text-neutral-text-secondary dark:text-neutral-text-muted">Login / Profil</span>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas (Transactional flow - no side/bottom nav) -->
+<main class="flex-grow flex items-center justify-center py-12 px-page-margin w-full max-w-container-max mx-auto">
+<div class="bg-surface border border-border rounded-xl w-full p-6 sm:p-8 flex flex-col gap-section-gap shadow-sm">
+<!-- Illustration -->
+<div class="flex justify-center">
+<img class="w-32 h-32 object-contain" data-alt="A clean, modern 3D illustration of a secure padlock with a subtle medical cross motif. The padlock is rendered in a smooth, matte finish primarily in bright white and healthcare teal (#005440) accents. It is presented against a pure white background with soft, diffused studio lighting. The style is minimalist, trustworthy, and clinical, suitable for a healthcare application's security page." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDB32yrsJYv3fyDYgiP7TmwejO2cl4kvvW4PWFKqDAU73vcAkMzcKxfNK77cjWVEyOP9u8OSBXG1tj-JKkM7RL2zRmIfFX6knMbjWSSvROaCizaXPTqxgRr3hmIXQJTpZTM7MENKWHnRFTNvdxe75q_0HZjjEqivs0cioVzLXHe5fc6ZhupHQPVrgdGSce521G9IKJlm760iki5R5Krq2OKz_ykdAVD7k5f7qgAWKllido1LXSdT2D_">
+</div>
+<!-- Header Text -->
+<div class="text-center space-y-2">
+<h1 class="font-headline-lg text-headline-lg text-primary font-bold">Lupa Password?</h1>
+<p class="font-body-md text-body-md text-neutral-text-secondary">
+                    Masukkan email atau nomor HP yang terdaftar untuk menerima kode verifikasi reset password.
+                </p>
+</div>
+<!-- Form Area -->
+<form class="flex flex-col gap-6" onsubmit="event.preventDefault();">
+<!-- Input Group -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-neutral-text-primary" for="contact-input">Email atau No. HP</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-neutral-text-muted pointer-events-none">contact_mail</span>
+<input class="w-full pl-10 pr-4 h-[44px] bg-surface border border-border rounded-lg font-body-md text-body-md text-neutral-text-primary placeholder:text-neutral-text-muted focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" id="contact-input" placeholder="contoh@email.com atau 0812..." type="text">
+</div>
+</div>
+<!-- Action Button -->
+<button class="w-full h-12 bg-primary text-on-primary font-title-card text-title-card rounded-lg hover:bg-primary-container active:opacity-80 transition-colors flex items-center justify-center min-h-touch-target-min" type="submit">
+                    Kirim Kode
+                </button>
+</form>
+<!-- Back Link -->
+<div class="text-center mt-2">
+<a class="inline-flex items-center justify-center gap-2 font-body-md text-body-md text-primary font-medium hover:underline active:opacity-80 transition-opacity" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+                    Kembali ke Login
+                </a>
+</div>
+</div>
+</main>
+<!-- Footer (From JSON) -->
+<footer class="bg-surface-container-low dark:bg-surface-dim w-full mt-section-gap border-t border-border dark:border-outline-variant">
+<div class="flex flex-col items-center gap-element-gap py-8 px-page-margin max-w-container-max mx-auto text-center">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed mb-2">Klinik Sehat</div>
+<div class="flex flex-wrap justify-center gap-4 sm:gap-6">
+<a class="font-body-md text-body-md text-neutral-text-secondary dark:text-neutral-text-muted hover:text-primary dark:hover:text-primary-fixed transition-colors cursor-pointer" href="#">Tentang Kami</a>
+<a class="font-body-md text-body-md text-neutral-text-secondary dark:text-neutral-text-muted hover:text-primary dark:hover:text-primary-fixed transition-colors cursor-pointer" href="#">Layanan</a>
+<a class="font-body-md text-body-md text-neutral-text-secondary dark:text-neutral-text-muted hover:text-primary dark:hover:text-primary-fixed transition-colors cursor-pointer" href="#">Kontak</a>
+<a class="font-body-md text-body-md text-neutral-text-secondary dark:text-neutral-text-muted hover:text-primary dark:hover:text-primary-fixed transition-colors cursor-pointer" href="#">Bantuan</a>
+</div>
+<div class="font-body-md text-body-md text-neutral-text-secondary dark:text-neutral-text-muted mt-4">
+                © 2024 Klinik Sehat. Semua Hak Dilindungi.
+            </div>
+</div>
+</footer>
+
+
+<nav class="fixed bottom-0 left-0 right-0 bg-surface border-t border-border flex justify-around items-center h-16 z-50">
+  <a href="#" class="flex flex-col items-center gap-1 text-neutral-text-secondary hover:text-primary transition-colors">
+    <span class="material-symbols-outlined">home</span>
+    <span class="text-label-sm">Beranda</span>
+  </a>
+  <a href="#" class="flex flex-col items-center gap-1 text-primary transition-colors">
+    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">calendar_month</span>
+    <span class="text-label-sm font-medium">Booking</span>
+  </a>
+  <a href="#" class="flex flex-col items-center gap-1 text-neutral-text-secondary hover:text-primary transition-colors">
+    <span class="material-symbols-outlined">history</span>
+    <span class="text-label-sm">Riwayat</span>
+  </a>
+  <a href="#" class="flex flex-col items-center gap-1 text-neutral-text-secondary hover:text-primary transition-colors">
+    <span class="material-symbols-outlined">person</span>
+    <span class="text-label-sm">Profil</span>
+  </a>
+</nav></body></html>

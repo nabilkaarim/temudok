@@ -1,0 +1,271 @@
+<!DOCTYPE html><html lang="id"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Klinik Sehat - Pilih Poli</title>
+<!-- Fonts & Icons -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary": "#005440",
+                    "border": "#E0E0E0",
+                    "danger": "#A32D2D",
+                    "on-error-container": "#93000a",
+                    "primary-container": "#0f6e56",
+                    "on-tertiary-fixed-variant": "#743329",
+                    "surface-bright": "#f7faf6",
+                    "surface-tint": "#086b53",
+                    "on-secondary-fixed-variant": "#004883",
+                    "on-surface": "#181d1a",
+                    "background": "#f7faf6",
+                    "on-tertiary": "#ffffff",
+                    "page-bg": "#F9F9F9",
+                    "surface-container-low": "#f1f4f1",
+                    "on-tertiary-container": "#ffd3cc",
+                    "secondary-container": "#7ab3ff",
+                    "success-light": "#EAF3DE",
+                    "surface-dim": "#d7dbd7",
+                    "on-secondary-container": "#00447e",
+                    "surface-container-lowest": "#ffffff",
+                    "warning": "#854F0B",
+                    "on-primary-fixed-variant": "#00513e",
+                    "on-secondary": "#ffffff",
+                    "surface": "#FFFFFF",
+                    "inverse-surface": "#2d312f",
+                    "on-primary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "surface-container": "#ebefeb",
+                    "surface-variant": "#e0e3e0",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed": "#3b0804",
+                    "surface-container-highest": "#e0e3e0",
+                    "secondary-fixed": "#d4e3ff",
+                    "neutral-text-secondary": "#666666",
+                    "outline": "#6f7a74",
+                    "tertiary-container": "#954c41",
+                    "inverse-primary": "#84d6b9",
+                    "inverse-on-surface": "#eef2ee",
+                    "neutral-text-primary": "#1A1A1A",
+                    "tertiary": "#78352b",
+                    "on-primary-container": "#9aedcf",
+                    "primary-light": "#E1F5EE",
+                    "neutral-text-muted": "#9E9E9E",
+                    "on-background": "#181d1a",
+                    "on-surface-variant": "#3f4944",
+                    "secondary-fixed-dim": "#a4c9ff",
+                    "surface-container-high": "#e5e9e5",
+                    "tertiary-fixed-dim": "#ffb4a8",
+                    "outline-variant": "#bec9c3",
+                    "primary-fixed": "#a0f3d4",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed": "#ffdad4",
+                    "success": "#3B6D11",
+                    "primary-fixed-dim": "#84d6b9",
+                    "on-primary-fixed": "#002117",
+                    "secondary": "#1960a6",
+                    "on-secondary-fixed": "#001c39"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "element-gap": "16px",
+                    "page-margin": "16px",
+                    "section-gap": "24px",
+                    "container-max": "600px",
+                    "stack-gap-sm": "8px",
+                    "touch-target-min": "40px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Public Sans"],
+                    "headline-md": ["Public Sans"],
+                    "body-md": ["Public Sans"],
+                    "title-card": ["Public Sans"],
+                    "headline-lg": ["Public Sans"],
+                    "label-sm": ["Public Sans"],
+                    "caption": ["Public Sans"]
+            },
+            "fontSize": {
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["18px", {"lineHeight": "24px", "fontWeight": "500"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "title-card": ["16px", {"lineHeight": "20px", "fontWeight": "500"}],
+                    "headline-lg": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                    "label-sm": ["13px", {"lineHeight": "18px", "fontWeight": "400"}],
+                    "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-page-bg font-body-md text-neutral-text-primary antialiased flex flex-col min-h-screen pb-20">
+<!-- TopAppBar -->
+<header class="bg-surface border-b border-border w-full top-0 sticky z-50">
+<div class="flex justify-between items-center h-16 px-page-margin max-w-container-max mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined font-headline-lg text-headline-lg font-bold text-primary" data-icon="medical_services">medical_services</span>
+<span class="font-headline-lg text-headline-lg font-bold text-primary">Klinik Sehat</span>
+</div>
+<div class="cursor-pointer active:opacity-80 hover:bg-primary-light transition-colors py-1 px-2 rounded">
+<span class="font-headline-md text-headline-md text-primary font-bold">Login / Profil</span>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-page-margin py-section-gap flex flex-col gap-section-gap">
+<!-- Stepper (Progress Bar) -->
+<section class="flex flex-col gap-stack-gap-sm">
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-end">
+<span class="font-label-sm text-label-sm text-neutral-text-secondary uppercase tracking-wider font-bold">Langkah 1 dari 5</span>
+<span class="font-caption text-caption text-primary font-medium">10%</span>
+</div>
+<!-- Progress track -->
+<div class="w-full h-2 bg-surface-variant rounded-full overflow-hidden">
+<!-- Progress fill -->
+<div class="h-full bg-primary w-1/5 rounded-full transition-all duration-300"></div>
+</div>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface mt-2">Pilih Poli Tujuan</h1>
+<p class="font-body-md text-body-md text-neutral-text-secondary">Silakan pilih poli yang sesuai dengan keluhan Anda untuk melanjutkan proses pendaftaran.</p>
+</section>
+<!-- Poli Grid Selection (Bento Style) -->
+<section class="grid grid-cols-2 md:grid-cols-3 gap-element-gap">
+<!-- Poli Umum (Spans wider on mobile to highlight primary option) -->
+<div class="poli-card col-span-2 md:col-span-1 bg-surface border border-border p-4 rounded-xl cursor-pointer transition-all duration-200 hover:border-primary hover:shadow-sm flex flex-col items-center justify-center text-center gap-3 min-h-[140px] relative overflow-hidden group" onclick="selectPoli(this)">
+<div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-5 transition-opacity"></div>
+<div class="w-12 h-12 rounded-full bg-primary-light flex items-center justify-center text-primary mb-1">
+<span class="material-symbols-outlined text-[28px]" data-icon="stethoscope">stethoscope</span>
+</div>
+<span class="font-title-card text-title-card text-on-surface">Poli Umum</span>
+</div>
+<!-- Poli Gigi -->
+<div class="poli-card bg-surface border border-border p-4 rounded-xl cursor-pointer transition-all duration-200 hover:border-primary hover:shadow-sm flex flex-col items-center justify-center text-center gap-3 min-h-[140px] relative overflow-hidden group" onclick="selectPoli(this)">
+<div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-5 transition-opacity"></div>
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary mb-1 transition-colors">
+<span class="material-symbols-outlined text-[28px]" data-icon="dentistry">dentistry</span>
+</div>
+<span class="font-title-card text-title-card text-on-surface">Poli Gigi</span>
+</div>
+<!-- Poli Anak -->
+<div class="poli-card bg-surface border border-border p-4 rounded-xl cursor-pointer transition-all duration-200 hover:border-primary hover:shadow-sm flex flex-col items-center justify-center text-center gap-3 min-h-[140px] relative overflow-hidden group" onclick="selectPoli(this)">
+<div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-5 transition-opacity"></div>
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary mb-1 transition-colors">
+<span class="material-symbols-outlined text-[28px]" data-icon="child_care">child_care</span>
+</div>
+<span class="font-title-card text-title-card text-on-surface">Poli Anak</span>
+</div>
+<!-- Poli Penyakit Dalam -->
+<div class="poli-card bg-surface border border-border p-4 rounded-xl cursor-pointer transition-all duration-200 hover:border-primary hover:shadow-sm flex flex-col items-center justify-center text-center gap-3 min-h-[140px] relative overflow-hidden group" onclick="selectPoli(this)">
+<div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-5 transition-opacity"></div>
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary mb-1 transition-colors">
+<span class="material-symbols-outlined text-[28px]" data-icon="monitor_heart">monitor_heart</span>
+</div>
+<span class="font-title-card text-title-card text-on-surface">Poli Penyakit Dalam</span>
+</div>
+<!-- Poli Mata -->
+<div class="poli-card bg-surface border border-border p-4 rounded-xl cursor-pointer transition-all duration-200 hover:border-primary hover:shadow-sm flex flex-col items-center justify-center text-center gap-3 min-h-[140px] relative overflow-hidden group" onclick="selectPoli(this)">
+<div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-5 transition-opacity"></div>
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary mb-1 transition-colors">
+<span class="material-symbols-outlined text-[28px]" data-icon="visibility">visibility</span>
+</div>
+<span class="font-title-card text-title-card text-on-surface">Poli Mata</span>
+</div>
+</section>
+<!-- Bottom Action -->
+<div class="mt-8 mb-4">
+<button class="w-full bg-surface-variant text-neutral-text-muted font-headline-md text-headline-md py-4 rounded-xl cursor-not-allowed transition-all duration-300 flex items-center justify-center gap-2 min-h-[touch-target-min]" disabled="" id="btn-lanjut">
+<span class="">Lanjut</span>
+<span class="material-symbols-outlined text-[20px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</main>
+<!-- Footer -->
+<nav class="fixed bottom-0 left-0 right-0 bg-surface border-t border-border z-50 flex justify-around items-center h-16 px-4 max-w-container-max mx-auto">
+  <a href="#" class="flex flex-col items-center gap-1 text-neutral-text-secondary hover:text-primary transition-colors">
+    <span class="material-symbols-outlined">home</span>
+    <span class="text-caption">Beranda</span>
+  </a>
+  <a href="#" class="flex flex-col items-center gap-1 text-primary">
+    <span class="material-symbols-outlined font-bold">calendar_month</span>
+    <span class="text-caption font-bold">Booking</span>
+  </a>
+  <a href="#" class="flex flex-col items-center gap-1 text-neutral-text-secondary hover:text-primary transition-colors">
+    <span class="material-symbols-outlined">history</span>
+    <span class="text-caption">Riwayat</span>
+  </a>
+  <a href="#" class="flex flex-col items-center gap-1 text-neutral-text-secondary hover:text-primary transition-colors">
+    <span class="material-symbols-outlined">person</span>
+    <span class="text-caption">Profil</span>
+  </a>
+</nav><footer class="bg-surface-container-low border-t border-border w-full mt-auto">
+<div class="flex flex-col items-center gap-element-gap py-8 px-page-margin max-w-container-max mx-auto text-center">
+<div class="font-headline-md text-headline-md font-bold text-primary">Klinik Sehat</div>
+<div class="flex flex-wrap justify-center gap-4">
+<a class="font-body-md text-body-md text-neutral-text-secondary hover:text-primary transition-colors cursor-pointer" href="#">Tentang Kami</a>
+<a class="font-body-md text-body-md text-neutral-text-secondary hover:text-primary transition-colors cursor-pointer" href="#">Layanan</a>
+<a class="font-body-md text-body-md text-neutral-text-secondary hover:text-primary transition-colors cursor-pointer" href="#">Kontak</a>
+<a class="font-body-md text-body-md text-neutral-text-secondary hover:text-primary transition-colors cursor-pointer" href="#">Bantuan</a>
+</div>
+<div class="font-caption text-caption text-neutral-text-muted">© 2024 Klinik Sehat. Semua Hak Dilindungi.</div>
+</div>
+</footer>
+<!-- Interactive Script -->
+<script>
+        function selectPoli(selectedCard) {
+            // 1. Reset all cards
+            const allCards = document.querySelectorAll('.poli-card');
+            allCards.forEach(card => {
+                // Remove active styling
+                card.classList.remove('border-primary', 'bg-primary-light', 'ring-1', 'ring-primary');
+                card.classList.add('border-border', 'bg-surface');
+                
+                // Reset icon background
+                const iconContainer = card.querySelector('div.w-12');
+                if (iconContainer) {
+                    iconContainer.classList.remove('bg-primary-light');
+                    iconContainer.classList.add('bg-surface-container');
+                }
+            });
+
+            // 2. Apply active styling to selected card
+            selectedCard.classList.remove('border-border', 'bg-surface');
+            selectedCard.classList.add('border-primary', 'bg-primary-light', 'ring-1', 'ring-primary');
+            
+            // Highlight icon background on selected
+            const activeIconContainer = selectedCard.querySelector('div.w-12');
+            if (activeIconContainer) {
+                activeIconContainer.classList.remove('bg-surface-container');
+                activeIconContainer.classList.add('bg-primary-light');
+            }
+
+            // 3. Enable 'Lanjut' Button
+            const btn = document.getElementById('btn-lanjut');
+            btn.disabled = false;
+            
+            // Swap classes for enabled state
+            btn.classList.remove('bg-surface-variant', 'text-neutral-text-muted', 'cursor-not-allowed');
+            btn.classList.add('bg-primary', 'text-on-primary', 'hover:opacity-90', 'cursor-pointer', 'shadow-sm');
+        }
+    </script>
+
+
+</body></html>

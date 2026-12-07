@@ -1,0 +1,104 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script></head><body class="bg-page-bg text-neutral-text-primary font-body-md antialiased min-h-screen flex flex-col pb-20">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-container-lowest w-full top-0 sticky border-b border-border dark:border-outline-variant z-50">
+<div class="flex items-center h-16 px-page-margin max-w-container-max mx-auto gap-4">
+<button class="material-symbols-outlined text-neutral-text-primary p-2 -ml-2 rounded-full hover:bg-surface-variant transition-colors cursor-pointer">arrow_back</button>
+<h1 class="font-headline-md text-headline-md font-bold text-neutral-text-primary">Konfirmasi Booking</h1>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-page-margin py-element-gap flex flex-col gap-8">
+<!-- Stepper -->
+<div class="w-full">
+<div class="flex justify-between items-center mb-stack-gap-sm">
+<span class="font-label-sm text-label-sm text-neutral-text-secondary font-medium">Langkah 5 dari 5</span>
+</div>
+<div class="w-full h-2 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary w-full rounded-full"></div>
+</div>
+</div>
+<p class="font-body-md text-body-md text-neutral-text-secondary">Silakan periksa kembali detail janji temu Anda sebelum mengonfirmasi.</p>
+<!-- Summary Card - Appointment -->
+<div class="bg-surface border border-border rounded-lg p-element-gap flex flex-col gap-element-gap shadow-sm p-6">
+<h2 class="font-title-card text-title-card font-bold text-neutral-text-primary text-headline-md">Detail Janji Temu</h2>
+<div class="flex items-center gap-element-gap">
+<img alt="dr. Sarah Johnson" class="w-16 h-16 rounded-full object-cover border border-border" src="https://www.gstatic.com/labs-code/stitch/stitch-placeholder-300x300.svg">
+<div class="flex flex-col">
+<span class="font-title-card text-title-card font-bold text-neutral-text-primary">dr. Sarah Johnson, Sp.PD</span>
+<span class="font-body-md text-body-md text-secondary">Poli Penyakit Dalam</span>
+</div>
+</div>
+<hr class="border-border">
+<div class="flex flex-col gap-stack-gap-sm">
+<div class="flex items-start gap-2 text-neutral-text-secondary">
+<span class="material-symbols-outlined text-[20px]">calendar_today</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm">Tanggal &amp; Waktu</span>
+<span class="font-body-md text-body-md text-neutral-text-primary">Senin, 12 Agustus 2024 • 09:00 WIB</span>
+</div>
+</div>
+<div class="flex items-start gap-2 text-neutral-text-secondary mt-2">
+<span class="material-symbols-outlined text-[20px]">location_on</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm">Lokasi</span>
+<span class="font-body-md text-body-md text-neutral-text-primary">Klinik Sehat Utama</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Summary Card - Patient -->
+<div class="bg-surface border border-border rounded-lg p-element-gap flex flex-col gap-element-gap shadow-sm p-6">
+<div class="flex justify-between items-center">
+<h2 class="font-title-card text-title-card font-bold text-neutral-text-primary text-headline-md">Data Pasien</h2>
+<button class="text-secondary font-label-sm text-label-sm font-medium hover:underline px-3 py-1 rounded-full border border-secondary/20 hover:bg-secondary/5">Ubah</button>
+</div>
+<div class="flex flex-col gap-stack-gap-sm">
+<span class="font-label-sm text-label-sm text-neutral-text-secondary">Nama Lengkap</span>
+<span class="font-body-md text-body-md text-neutral-text-primary">Budi Santoso</span>
+</div>
+<hr class="border-border">
+<div class="flex flex-col gap-stack-gap-sm">
+<span class="font-label-sm text-label-sm text-neutral-text-secondary">Nomor Telepon</span>
+<span class="font-body-md text-body-md text-neutral-text-primary">+62 812-3456-7890</span>
+</div>
+<hr class="border-border">
+<div class="flex flex-col gap-stack-gap-sm">
+<span class="font-label-sm text-label-sm text-neutral-text-secondary">Email</span>
+<span class="font-body-md text-body-md text-neutral-text-primary">budi.santoso@email.com</span>
+</div>
+<hr class="border-border">
+<div class="flex flex-col gap-stack-gap-sm">
+<span class="font-label-sm text-label-sm text-neutral-text-secondary">Keluhan (Opsional)</span>
+<span class="font-body-md text-body-md text-neutral-text-primary">Pemeriksaan rutin pasca pemulihan tifus. Sesekali masih merasa mual di pagi hari.</span>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex flex-col gap-stack-gap-sm mt-4 pb-4">
+<button class="w-full bg-primary text-on-primary font-title-card text-title-card py-3 px-4 rounded-lg flex justify-center items-center gap-2 hover:bg-primary/90 transition-colors min-h-touch-target-min shadow-sm font-bold">
+            Konfirmasi Janji Temu
+        </button>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-surface border-t border-border z-50 h-[64px] pb-safe">
+<div class="flex items-center justify-around h-full px-4 max-w-container-max mx-auto">
+<a class="flex flex-col items-center gap-1 cursor-pointer text-neutral-text-secondary hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-label-sm leading-none">Beranda</span>
+</a>
+<a class="flex flex-col items-center gap-1 cursor-pointer text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">calendar_month</span>
+<span class="text-[10px] font-label-sm font-bold leading-none">Booking</span>
+</a>
+<a class="flex flex-col items-center gap-1 cursor-pointer text-neutral-text-secondary hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">history</span>
+<span class="text-[10px] font-label-sm leading-none">Riwayat</span>
+</a>
+<a class="flex flex-col items-center gap-1 cursor-pointer text-neutral-text-secondary hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-label-sm leading-none">Profil</span>
+</a>
+</div>
+</nav>
+<style class="">
+    /* Safe area padding for iOS devices</style></body></html>
